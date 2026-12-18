@@ -41,7 +41,7 @@ Institutional-quality infrastructure should not be available only after a firm h
 * [What Is Graviron?](https://graviron.com/insights/what-is-graviron)
 * [Insights](https://graviron.com/insights)
 * [LinkedIn](https://www.linkedin.com/company/gravirontech)
-* [X / Twitter](https://x.com/GravironTech)
+* [X / Twitter](https://x.com/GravironHQ)
 * [Contact Graviron](https://graviron.com/contact)
 
 ## About Graviron
