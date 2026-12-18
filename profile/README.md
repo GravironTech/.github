@@ -40,6 +40,8 @@ Institutional-quality infrastructure should not be available only after a firm h
 * [Official website](https://graviron.com)
 * [What Is Graviron?](https://graviron.com/insights/what-is-graviron)
 * [Insights](https://graviron.com/insights)
+* [Private Capital Operations ROI Calculator](https://graviron.com/tools/investor-reporting-cost-calculator)
+* [2027 Private Capital Technology Landscape](https://graviron.com/research/private-capital-technology-landscape-2027)
 * [LinkedIn](https://www.linkedin.com/company/gravirontech)
 * [X / Twitter](https://x.com/GravironHQ)
 * [Contact Graviron](https://graviron.com/contact)
