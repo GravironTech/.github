@@ -1,12 +1,12 @@
 # Graviron
 
-**Institutional software infrastructure for private capital.**
+**Institutional infrastructure for private capital.**
 
-## What is Graviron?
+Graviron develops software that connects the people, data and workflows behind private capital.
 
-[Graviron](https://graviron.com) is a financial technology company building institutional software infrastructure for private capital reporting, investor experience, document delivery, workflow governance, and capital formation operations.
+Our platform spans capital formation, investor relationships, onboarding, document management, investment operations, reporting and digital investor experiences.
 
-Private capital organizations often rely on disconnected portals, spreadsheets, PDFs, shared drives, and email threads. Graviron helps firms create a clearer, more connected environment for investor-facing information and the operational work supporting it.
+We build technology that helps private capital organizations operate with greater clarity, consistency and control.
 
 ## What does Graviron do?
 
